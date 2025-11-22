@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    width : 1000px;
+    gap:15px;
+    /* height: 600px; */
+    margin: auto;
+    margin-top: 10%;
+    border: 1px solid orange;
+    justify-content: space-between;
+    flex-grow: 1;
+    padding: 70px;
+    border-radius: 15px;
+}
+.top{
+        display: flex;
+        padding: 20px;
+        gap:20px;
+}
+.subdiv{
+    border: 1px solid orange;
+    margin-top : 100px;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    
+
+}
+.bottom{
+    padding-left: 500px;
+}
+.bottom button{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    border-radius: 15px;
+}

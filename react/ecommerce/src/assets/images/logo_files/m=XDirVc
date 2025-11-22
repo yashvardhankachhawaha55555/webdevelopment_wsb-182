@@ -1,0 +1,8 @@
+"use strict";loaded_1_18(function(_){var window=this;
+_.h("XDirVc");
+var Whd=class extends _.av{static Za(){return{service:{focus:_.Thd,page:_.IJ}}}constructor(a){super();this.Aa=null;this.focus=a.service.focus;this.oa=this.Ka();this.Ea=_.$u(this.La,200,this);this.Aa=a.service.page.oa;this.Na=_.Cg(this.Ka().getData("shouldRestoreFocusOnDismissal"),!1)}yf(){this.oa.hasClass("QQbpHb")||this.oa.addClass("QQbpHb");_.Rhd(this.focus,this.oa);this.Aa&&(this.Aa.addEventListener("mousedown",this.Ea,{passive:!0}),this.Aa.addEventListener("touchstart",this.Ea,{passive:!0}));
+if(_.hv(this,"YPce7b").size()===0)(0,_.Sp)(()=>{this.oa.hasClass("QQbpHb")&&this.Ga()},6E3);else{const a=this.Va("YPce7b").el();_.Gp(this,a).then(b=>{b.oa(()=>{this.Ja()})})}}Ja(){_.wf(this.oa.el(),"TY7IWc")}La(a){a=a.target;_.xf(this.oa.el(),a)||this.Ga(void 0,!0,!0)}Ga(a,b=!1,c=!1){this.oa.el()&&(this.Aa&&(this.Aa.removeEventListener("mousedown",this.Ea),this.Aa.removeEventListener("touchstart",this.Ea)),this.oa.removeClass("QQbpHb"),this.oa.remove(),c||!this.Na&&!b?c&&(this.focus.oa=null):(0,_.Sp)(()=>
+{_.Shd(this.focus)},500))}};Whd.prototype.$wa$aae8ye=function(){return this.Ga};Whd.prototype.$wa$i2ZdPe=function(){return this.Ja};Whd.prototype.$wa$npT2md=function(){return this.yf};_.dv(_.neb,Whd);
+_.l();
+});
+// Google Inc.

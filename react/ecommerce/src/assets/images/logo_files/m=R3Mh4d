@@ -1,0 +1,6 @@
+"use strict";loaded_1_19(function(_){var window=this;
+_.h("R3Mh4d");
+var Vhd=class extends _.av{constructor(){super();this.handler=null}oa(a){this.handler=a}kd(){this.handler&&this.handler()}};Vhd.prototype.$wa$h5M12e=function(){return this.kd};_.dv(_.meb,Vhd);
+_.l();
+});
+// Google Inc.

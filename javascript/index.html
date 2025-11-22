@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>percentage calculater</title>
+    <script>
+        var engmarks = Number(prompt("enter eng marks "));
+        var mathsmarks = Number(prompt("enter maths marks "));
+        var sciencemarks = Number(prompt("enter science marks "));
+        var hindimarks = Number(prompt("enter hindi marks "));
+        var comptmarks = Number(prompt("enter computer marks "));
+        if (engmarks <= 100 || mathsmarks <= 100 || sciencemarks <= 100 || hindimarks <= 100 || comptmarks <= 100) {
+            var percent = (engmarks + mathsmarks + sciencemarks + hindimarks + comptmarks) / 5;
+            if (percent <= 100 && percent > 60) {
+                document.write("<h1>1st division</h1>")
+            }
+            else if (percent <= 60 && percent > 48) {
+                document.write("<h1>2nd division </h1>")
+            }
+            else if (percent <= 48 && percent > 36) {
+                document.write("<h1>3rd division </h1>")
+            }
+            else if(percent <=36 && percent > 0) {
+                document.write("<h1>fail</h1>")
+            }
+            else  {
+                document.write("<h1>Invalid number</h1>")
+            }
+        }
+        else {
+            alert("marks of any one subjects is incorrect");
+        }
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>
